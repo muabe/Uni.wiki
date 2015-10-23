@@ -17,7 +17,6 @@ UpdateListener는 layout의 초기화나 update를 할때 이벤트를 처리할
 >build시
 ```java
 Viewer.build(LoginViewer.class, this)
-	.setAsync(true)
 	.setLoadLayout(R.layout.loading, null)
 	.change(R.id.frame);
 ```
