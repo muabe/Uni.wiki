@@ -9,7 +9,7 @@ setLoadLayout(int R_layout_id, UpdateListener updateListener)
 ```
 
 <br>
-### setLoadLayout
+## setLoadLayout
 두개의 매개변수를 받는데 R_layout_id은 Loading시 띄워줄 layout.xml이고<br>
 UpdateListener는 layout의 초기화나 update를 할때 이벤트를 처리할수 있습니다.<br>
 이벤트를 처리할 내용이 없다면 null을 넣으면 됩니다.
